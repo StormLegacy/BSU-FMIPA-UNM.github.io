@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Sampah Unit Fakultas MIPA UNM</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- FontAwesome untuk ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="images/Logo-UNM 2.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="eco-framed-body">
+<div class="eco-page-shell">
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark-custom shadow-sm sticky-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/logo_BSU.png" alt="logo BSU">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Beranda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="work.html">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="news.html">Berita</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Lainnya
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="about.html">Tentang Kami</a></li>
+                            <li><a class="dropdown-item" href="testimoni.html">Testimoni</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="contact.html">Hubungi Kami</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex align-items-center my-2 my-lg-0 navbar-search-form" role="search">
+                    <input class="form-control form-control-sm me-2" type="search" placeholder="Cari sesuatu..." aria-label="Search"/>
+                    <button class="btn btn-green btn-sm btn-search-nav" type="submit">
+                        <i class="fa-solid fa-magnifying-glass"></i> Cari
+                    </button>
+                </form>
+            </div>
+        </div>
+    </nav>
+    <!-- Akhir Navbar -->
+
+    <!-- Hero Carousel Full-Bleed (Sesuai Layout Referensi) -->
+    <section class="eco-hero-wrapper">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="images/img1 (2).jpeg" class="d-block w-100" alt="foto 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="images/img1 (4).jpeg" class="d-block w-100" alt="FMIPA UNM Cairkan Dana Bank Sampah">
+                </div>
+                <div class="carousel-item">
+                    <img src="https://analisishmjkimiafmipaunmgroup.wordpress.com/wp-content/uploads/2026/06/10004205548049966543220286412.jpg" class="d-block w-100" alt="Merajut Sirkularitas BSU FMIPA UNM">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- Overlay Teks Hero -->
+        <div class="eco-hero-overlay">
+            <div class="container px-4 px-lg-5">
+                <div class="eco-hero-content">
+                    <div class="eco-hero-pill-badge">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>Bank Sampah Unit FMIPA UNM</span>
+                    </div>
+                    <h1 class="eco-hero-title">Bank Sampah Unit<br>FMIPA UNM</h1>
+                    <p class="eco-hero-subtitle">
+                        Sustainable Waste Management Part of FMIPA UNM
+                        <a href="https://www.instagram.com/fmipaunm/" target="_blank">@fmipaunm</a>
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="news.html" class="btn btn-hero-eco">SELENGKAPNYA</a>
+                        <a href="contact.html" class="btn btn-hero-outline">HUBUNGI KAMI</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Akhir Hero Carousel -->
+
+    <!-- Floating Sage-Green Pill Bar: Dashboard Portal Publik BSU -->
+    <div class="eco-floating-bar-wrap">
+        <div class="eco-sage-pill-shell">
+            <div class="stats-box px-4 py-3">
+                <div class="row text-center g-3 align-items-center">
+                    <!-- 1. Total Sampah Masuk -->
+                    <div class="col-6 col-lg-3 border-end">
+                        <div class="stat-item">
+                            <div class="d-flex align-items-center justify-content-center mb-1">
+                                <i class="fa-solid fa-scale-balanced text-success fs-4 me-2"></i>
+                                <span class="stat-number" id="portalTotalKg">1.979,5</span><span class="fs-6 fw-bold text-success ms-1">kg</span>
+                            </div>
+                            <div class="fw-bold text-dark small text-uppercase" style="font-size: 0.72rem;">Total Sampah Masuk</div>
+                            <div class="text-muted" style="font-size: 0.72rem;">Setoran BSU FMIPA UNM</div>
+                        </div>
+                    </div>
+
+                    <!-- 2. Jumlah Transaksi Setoran -->
+                    <div class="col-6 col-lg-3 border-end">
+                        <div class="stat-item">
+                            <div class="d-flex align-items-center justify-content-center mb-1">
+                                <i class="fa-solid fa-receipt text-success fs-4 me-2"></i>
+                                <span class="stat-number" id="portalDepositCount">171</span>
+                            </div>
+                            <div class="fw-bold text-dark small text-uppercase" style="font-size: 0.72rem;">Jumlah Transaksi Setoran</div>
+                            <div class="text-muted" style="font-size: 0.72rem;">Tercatat oleh Petugas BSU</div>
+                        </div>
+                    </div>
+
+                    <!-- 3. Jenis Sampah Tercatat -->
+                    <div class="col-6 col-lg-3 border-end">
+                        <div class="stat-item">
+                            <div class="d-flex align-items-center justify-content-center mb-1">
+                                <i class="fa-solid fa-layer-group text-success fs-4 me-2"></i>
+                                <span class="stat-number" id="portalCategoryCount">18</span><span class="fs-6 fw-bold text-success ms-1">Jenis</span>
+                            </div>
+                            <div class="fw-bold text-dark small text-uppercase" style="font-size: 0.72rem;">Jenis Sampah Tercatat</div>
+                            <div class="text-muted" style="font-size: 0.72rem;">Kategori Sampah Terkelola</div>
+                        </div>
+                    </div>
+
+                    <!-- 4. Akses Portal Publik BSU -->
+                    <div class="col-6 col-lg-3">
+                        <div class="stat-item">
+                            <a href="https://fmipa.unm.ac.id/bank-sampah/" target="_blank" rel="noopener" class="btn btn-green btn-sm px-3 py-2 mb-1">
+                                <i class="fa-solid fa-chart-column me-1"></i> Portal Publik
+                            </a>
+                            <div class="text-muted" id="portalSyncStatus" style="font-size: 0.72rem;">Dashboard Informasi Sampah</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Split Intro / About Us Section (Profil BSU - Sesuai Layout Tengah Referensi) -->
+    <section class="eco-about-section">
+        <div class="container px-4 px-lg-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5 text-center">
+                    <div class="eco-about-photo-frame">
+                        <div class="eco-floating-badge-top">
+                            <i class="fa-solid fa-leaf fs-5 mb-1"></i>
+                            <span>Profil BSU</span>
+                        </div>
+                        <div class="eco-about-photo-card">
+                            <img src="images/logo_BSU.png" alt="About Us" class="img-fluid">
+                        </div>
+                        <div class="eco-floating-badge-bottom">
+                            <i class="fa-solid fa-recycle"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <h2 class="eco-section-heading display-6 mb-3">Tentang BSU FMIPA UNM</h2>
+                    <p class="text-muted mb-3 lh-lg">Bank Sampah Unit (BSU) FMIPA UNM adalah fasilitas pengelolaan sampah mandiri yang diresmikan untuk mewujudkan kampus yang peduli lingkungan dan berkelanjutan. Berbasis pada konsep <strong class="text-dark">ekonomi sirkular</strong> dan <strong class="text-dark">Tujuan Pembangunan Berkelanjutan (SDGs)</strong>, unit ini mengumpulkan serta memilah sampah dari seluruh sivitas akademika untuk diolah kembali menjadi produk bermanfaat seperti kompos, eco-enzyme, maupun bernilai tabungan rupiah.</p>
+                    <p class="text-muted mb-4 lh-lg">Dengan dukungan pimpinan fakultas serta partisipasi aktif mahasiswa, dosen, dan tenaga kependidikan, BSU FMIPA UNM terus berkomitmen memfasilitasi gerakan pemilahan sampah demi terciptanya lingkungan kampus yang bersih, asri, dan produktif.</p>
+
+                    <div class="d-flex flex-wrap align-items-center gap-3">
+                        <a href="about.html" class="btn btn-green px-4 py-2"><i class="fa-solid fa-circle-info me-2"></i>Selengkapnya Tentang Kami</a>
+                        <a href="work.html" class="text-success fw-semibold text-decoration-none px-2">Lihat Layanan Kami <i class="fa-solid fa-arrow-right ms-1"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section (Soft Pastel Sage-Green 3-Card Layout) -->
+    <section class="eco-sage-section">
+        <div class="container px-4 px-lg-5">
+            <div class="text-center mb-5">
+                <h2 class="eco-section-heading display-6">Kami Menyediakan</h2>
+            </div>
+            <div class="row g-4">
+                <!-- Service 1 -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-seedling fa-xl"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Pemilahan Sampah Organik</h5>
+                        <p class="text-muted small mb-4 flex-grow-1">Proses pemilahan dan pengelolaan limbah yang berasal dari sisa makhluk hidup (seperti sisa makanan atau Daun) agar dapat diolah kembali menjadi produk yang bermanfaat seperti kompos atau eco-enzyme.</p>
+                        <div>
+                            <a href="work.html#organik" class="btn btn-green btn-sm px-4 py-2">Lihat Layanan</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-recycle fa-xl"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Menerima Sampah Anorganik</h5>
+                        <p class="text-muted small mb-4 flex-grow-1">Layanan pengumpulan dan penerimaan sampah non-organik (seperti plastik, kertas, atau logam) yang dapat didaur ulang guna mengurangi volume timbunan sampah di lingkungan kampus.</p>
+                        <div>
+                            <a href="work.html#anorganik" class="btn btn-green btn-sm px-4 py-2">Lihat Layanan</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <div class="service-icon-box">
+                            <i class="fa-solid fa-trash-can fa-xl"></i>
+                        </div>
+                        <h5 class="fw-bold mb-2">Menerima Sampah Eksternal & Internal FMIPA UNM</h5>
+                        <p class="text-muted small mb-4 flex-grow-1">Fasilitas penerimaan sampah yang tidak hanya terbuka bagi civitas akademika di dalam lingkup FMIPA UNM (internal), tetapi juga terbuka bagi pihak luar atau masyarakat umum (eksternal) untuk berpartisipasi dalam pengelolaan sampah.</p>
+                        <div>
+                            <a href="work.html#cakupan" class="btn btn-green btn-sm px-4 py-2">Lihat Layanan</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Berita Section -->
+    <section class="news-section">
+        <div class="container px-4 px-lg-5">
+            <div class="text-center mb-5">
+                <h2 class="eco-section-heading display-6">Berita Terkini</h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Berita 1 (Terbaru) -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="news-card d-flex flex-column h-100">
+                        <div class="overflow-hidden">
+                            <img src="images/img1 (4).jpeg" class="news-img" alt="FMIPA UNM Cairkan Dana Bank Sampah">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1 bg-white">
+                            <span class="news-date mb-2"><i class="fa-regular fa-calendar-days me-2"></i>OKTOBER 26, 2026</span>
+                            <a href="https://fmipa.unm.ac.id/2026/10/26/%e2%99%bb%ef%b8%8f-fmipa-unm-cairkan-dana-bank-sampah-dari-sampah-plastik-menjadi-rupiah-dari-kampus-menuju-sdgs-%f0%9f%8c%b1%f0%9f%92%9a/" target="_blank" class="news-title mb-3">♻️ FMIPA UNM Cairkan Dana Bank Sampah: Dari Sampah Plastik Menjadi Rupiah, Dari Kampus Menuju SDGs 🌱💚</a>
+                            <a href="https://fmipa.unm.ac.id/2026/10/26/%e2%99%bb%ef%b8%8f-fmipa-unm-cairkan-dana-bank-sampah-dari-sampah-plastik-menjadi-rupiah-dari-kampus-menuju-sdgs-%f0%9f%8c%b1%f0%9f%92%9a/" target="_blank" class="btn btn-green btn-sm mt-auto align-self-start px-3">Baca Artikel</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Berita 2 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="news-card d-flex flex-column h-100">
+                        <div class="overflow-hidden">
+                            <img src="https://analisishmjkimiafmipaunmgroup.wordpress.com/wp-content/uploads/2026/06/10004205548049966543220286412.jpg" class="news-img" alt="Berita 2">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1 bg-white">
+                            <span class="news-date mb-2"><i class="fa-regular fa-calendar-days me-2"></i>JUNI 29, 2026</span>
+                            <a href="https://analisishmjkimiafmipaunmgroup.wordpress.com/2026/06/29/merajut-sirkularitas-menumbuhkan-kebermanfaatan-langkah-bsu-fmipa-unm-kelola-sampah-kampus/" target="_blank" class="news-title mb-3">Merajut Sirkularitas, Menumbuhkan Kebermanfaatan: Langkah BSU FMIPA UNM Kelola Sampah Kampus</a>
+                            <a href="https://analisishmjkimiafmipaunmgroup.wordpress.com/2026/06/29/merajut-sirkularitas-menumbuhkan-kebermanfaatan-langkah-bsu-fmipa-unm-kelola-sampah-kampus/" target="_blank" class="btn btn-green btn-sm mt-auto align-self-start px-3">Baca Artikel</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Berita 3 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="news-card d-flex flex-column h-100">
+                        <div class="overflow-hidden">
+                            <img src="https://analisishmjkimiafmipaunmgroup.wordpress.com/wp-content/uploads/2026/06/1000420406214933337720257808.jpg?w=1440" class="news-img" alt="Berita 3">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1 bg-white">
+                            <span class="news-date mb-2"><i class="fa-regular fa-calendar-days me-2"></i>JUNI 29, 2026</span>
+                            <a href="https://analisishmjkimiafmipaunmgroup.wordpress.com/2026/06/29/bsu-fmipa-unm-perluas-partisipasi-sivitas-akademika-lewat-program-nasabah-bank-sampah/" target="_blank" class="news-title mb-3">BSU FMIPA UNM Perluas Partisipasi Sivitas Akademika Lewat Program Nasabah Bank Sampah</a>
+                            <a href="https://analisishmjkimiafmipaunmgroup.wordpress.com/2026/06/29/bsu-fmipa-unm-perluas-partisipasi-sivitas-akademika-lewat-program-nasabah-bank-sampah/" target="_blank" class="btn btn-green btn-sm mt-auto align-self-start px-3">Baca Artikel</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Berita 4 -->
+                <div class="col-md-6 col-lg-3">
+                    <div class="news-card d-flex flex-column h-100">
+                        <div class="overflow-hidden">
+                            <img src="images/img1 (7).jpeg" class="news-img" alt="Berita 4">
+                        </div>
+                        <div class="p-4 d-flex flex-column flex-grow-1 bg-white">
+                            <span class="news-date mb-2"><i class="fa-regular fa-calendar-days me-2"></i>ARSIP</span>
+                            <a href="https://fmipa.unm.ac.id/category/news/" target="_blank" class="news-title mb-3">Selengkapnya Mengenai Berita Fakultas MIPA UNM</a>
+                            <a href="https://fmipa.unm.ac.id/category/news/" target="_blank" class="btn btn-green btn-sm mt-auto align-self-start px-3">Buka Arsip</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Akhir Berita Section -->
+
+    <!-- Footer (Tanpa Kotak Kirim Saran) -->
+    <footer>
+        <div class="container px-4 px-lg-5">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-5">
+                    <h5>Hubungi Kami</h5>
+                    <p class="small text-light mb-2"><i class="fa-solid fa-location-dot me-2"></i>Lokasi <br>
+                    FMIPA UNM Parangtambung Campus Daeng Tata Street, Makassar, South Sulawesi, Indonesia</p>
+                    <p class="small text-light mb-1"><i class="fa-solid fa-phone me-2"></i>+62 853-4001-2245 (Humaerah)</p>
+                    <p class="small text-light mb-2"><i class="fa-solid fa-phone me-2"></i>+62 853-1470-0612 (Amel)</p>
+                    <p class="small text-light mb-3"><i class="fa-solid fa-envelope me-2"></i>demo@gmail.com</p>
+                    <div class="social-icons">
+                        <a href="#" class="text-white me-2"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="text-white me-2"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/bsu.fmipa_unm/" target="_blank" class="text-white"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-3">
+                    <h5>Links</h5>
+                    <ul class="list-unstyled small">
+                        <li><a href="about.html" class="text-decoration-none text-light mb-1 d-block">Tentang Kami</a></li>
+                        <li><a href="work.html" class="text-decoration-none text-light mb-1 d-block">Layanan</a></li>
+                        <li><a href="news.html" class="text-decoration-none text-light mb-1 d-block">Berita</a></li>
+                        <li><a href="testimoni.html" class="text-decoration-none text-light mb-1 d-block">Testimoni</a></li>
+                        <li><a href="contact.html" class="text-decoration-none text-light mb-1 d-block">Hubungi Kami</a></li>
+                        <li><a href="https://medigrafia.com/edukasi-pengelolaan-sampah-membangun-kesadaran-lingkungan/#gsc.tab=0" target="_blank" class="text-decoration-none text-light mb-1 d-block">Edukasi Sampah</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-5 col-md-4">
+                    <h5>Tentang Singkat</h5>
+                    <p class="small text-light lh-base mb-3">BSU FMIPA UNM (Bank Sampah Unit Fakultas Matematika dan Ilmu Pengetahuan Alam Universitas Negeri Makassar) diresmikan pada Rabu, 10 Juni 2026 sebagai sarana edukasi dan inovasi lingkungan sivitas akademika.</p>
+                    <div class="p-3 rounded-3" style="background: rgba(255,255,255,0.08); border-left: 3px solid #A6C191;">
+                        <span class="small text-light d-block fw-semibold"><i class="fa-solid fa-recycle text-success me-1"></i> Ekonomi Sirkular Kampus</span>
+                        <span class="small text-white-50">Mengubah limbah organik dan anorganik menjadi bernilai ekonomis dan ramah lingkungan.</span>
+                    </div>
+                </div>
+            </div>
+            <hr class="border-light opacity-25 my-4">
+            <div class="text-center text-light small">
+                2026 All Rights Reserved. Bank Sampah Unit (BSU) FMIPA UNM
+            </div>
+        </div>
+    </footer>
+
+</div><!-- /.eco-page-shell -->
+
+    <!-- CDN jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
